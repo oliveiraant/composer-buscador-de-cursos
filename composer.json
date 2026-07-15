@@ -3,7 +3,6 @@
   "version": "1.0.0",
   "description": "Busca títulos de livros",
   "minimum-stability": "stable",
-  "license": " ",
   "authors": [
     {
       "name": "Antonio Oliveira",
@@ -41,6 +40,7 @@
     "scripts-descriptions": {
       "check": "Executa as verificações do código. PHAN, PHPCS e PHPUNIT."
     }
-  }
+  },
+  "license": "GPL-3.0"
 }
 
