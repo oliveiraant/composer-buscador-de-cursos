@@ -41,6 +41,6 @@
       "check": "Executa as verificações do código. PHAN, PHPCS e PHPUNIT."
     }
   },
-  "license": "GPL-3.0"
+  "license": "GPL-3.0-or-later"
 }
 
