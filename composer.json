@@ -1,6 +1,6 @@
 {
   "name": "acao03/buscador-livros",
-  "version": "1.2.0.0",
+  "version": "1.2.0",
   "description": "Busca títulos de livros",
   "minimum-stability": "stable",
   "authors": [
