@@ -1,0 +1,46 @@
+{
+  "name": "acao03/buscador-livros",
+  "version": "1.0.0",
+  "description": "Busca títulos de livros",
+  "minimum-stability": "stable",
+  "license": " ",
+  "authors": [
+    {
+      "name": "Antonio Oliveira",
+      "email": "acao03@gmail.com"
+    }
+  ],
+  "require": {
+    "guzzlehttp/guzzle": "^7.14",
+    "symfony/dom-crawler": "^v8.1.1",
+    "symfony/css-selector": "^8.1"
+  },
+  "autoload": {
+    "psr-4": {
+      "Acao03\\BuscadorDeLivros\\": "src/"
+    }
+  },
+  "type": "library",
+  "require-dev": {
+    "phpunit/phpunit": "^13.2",
+    "squizlabs/php_codesniffer": "^4.0",
+    "phan/phan": "^6.0"
+  },
+  "scripts": {
+    "test": "phpunit tests\\TestBuscadordeLivros.php",
+    "cs": "phpcs --standard=PSR12 src/",
+    "phan": "phan --allow-polyfill-parser",
+    "check": [
+      "@phan",
+      "@cs",
+      "@test"
+    ],
+    "post-update-cmd": [
+      "@test"
+    ],
+    "scripts-descriptions": {
+      "check": "Executa as verificações do código. PHAN, PHPCS e PHPUNIT."
+    }
+  }
+}
+
